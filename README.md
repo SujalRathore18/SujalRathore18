@@ -2,9 +2,13 @@
 
 🎓 2nd Year Computer Science Engineering Student  
 💻 Passionate about building projects & learning new technologies  
-🤝 Open to internships, hackathon collaborations & developer communities
 
 ---
+## 👨‍💻 About Me
+- 🌱 Currently learning **Java & DSA (beginner level)**
+- 💡 Exploring **Web Development & AI basics**
+- 🤝 Open to **hackathon collaboration & internship opportunities**
+- 🎯 Goal: Become a confident software engineer with strong fundamentals
 
 ## 🚀 Projects I've Built
 
@@ -40,9 +44,20 @@ A repository named **Micro** — *(add a small description here about what it is
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Solidity, HTML, CSS  
-- **Focus Areas:** Web Development, Blockchain, AI Projects  
-- **Tools:** Git & GitHub
+**Languages:**
+- Java (Learning)
+- C++ (Basics)
+
+
+**Web:**
+- HTML
+- CSS
+- Javascript
+
+
+**Tools:**
+- Git & GitHub
+- VS Code
 
 ---
 
