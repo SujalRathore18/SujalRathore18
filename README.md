@@ -28,12 +28,6 @@ My personal portfolio website built with **HTML & CSS** to showcase my skills an
 
 ---
 
-### 🔹 **Adaptive Student Learning System**
-An AI-powered system aimed at helping students learn more effectively using adaptive techniques.
-
-🔗 [View Repository](https://github.com/SujalRathore18/adaptive-student-learning-continuity)
-
----
 
 ### 🔹 **Micro**
 A repository named **Micro** — *(add a small description here about what it is, what tech you used, and what you learned!)*
